@@ -1,5 +1,5 @@
-import os
+import subprocess
 
 
 def ping(host):
-    os.system("ping " + host + " -n 1")
+    subprocess.run(["ping", "-n", "1", "--", host], check=True)
